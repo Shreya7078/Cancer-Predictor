@@ -1,5 +1,4 @@
 Flask
-pickle
 numpy
 pandas
 matplotlib
