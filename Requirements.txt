@@ -1,0 +1,8 @@
+Flask
+pickle
+numpy
+pandas
+matplotlib
+scikit-learn
+gunicorn
+seaborn

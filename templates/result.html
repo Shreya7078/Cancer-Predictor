@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="card">
+
+    <h3 class="title">Prediction Result</h3>
+
+    <div class="result-box">
+        <p class="prediction-text">{{ prediction }}</p>
+
+        <p class="prob-text"><b>Cancer (Malignant) Probability:</b> {{ prob_malignant | round(2) }}%</p>
+        <p class="prob-text"><b>No Cancer (Benign) Probability:</b> {{ prob_benign | round(2) }}%</p>
+
+        <!-- <div class="prob-bar">
+            <div class="prob-fill" style="width: {{ probability }}%;"></div>
+        </div> -->
+    </div>
+
+    <h3 class="section-title mt-20">Feature Importance</h3>
+    <img src="/static/feature_importance_top5.png" class="image">
+
+    <a href="/" class="btn-back">← Back to Home</a>
+
+</div>
+
+{% endblock %}
